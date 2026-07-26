@@ -9,7 +9,13 @@ import {
   assertSchemaValid,
   runSchemaCases,
 } from "@lucid-softworks/schema-testkit";
+import { numberSchema } from "@lucid-softworks/schema-primitives";
 
+const portSchema = numberSchema({
+  integer: true,
+  maximum: 65_535,
+  minimum: 1,
+});
 assertSchemaValid(portSchema, 3000);
 assertSchemaInvalid(portSchema, -1);
 
