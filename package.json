@@ -1,6 +1,6 @@
 {
   "name": "@lucid-softworks/schema-testkit",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Framework-neutral assertions and case runners for schema authors.",
   "keywords": [
     "javascript",
